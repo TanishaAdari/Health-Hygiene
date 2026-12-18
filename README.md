@@ -23,7 +23,7 @@ The website focuses on presenting health and hygiene information through a clean
 1. Clone the repository:
 
    ```bash
-   git clone <>
+   git clone <https://github.com/TanishaAdari/Health-Hygiene>
    ```
 
 2. Open the project folder.
